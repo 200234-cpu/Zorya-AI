@@ -8,7 +8,7 @@
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Engine](https://img.shields.io/badge/engine-Qwen%20%2B%20Ollama-ff69b4)
-![Developer](https://img.shields.io/badge/developer-wiench-cloud)
+![Developer](https://img.shields.io/badge/developer-Wiench_Cloud-blue)
 
 ---
 
@@ -79,7 +79,7 @@ $env:ZORYA_MODEL="qwen2.5:14b"; python zorya_ai.py
 - удаление одного файла не помогает — восстанавливается из резервного.
 
 ⚠️ Локальные лимиты — защита от случайных и «ленивых» обходов. Ключ выводится из значений
-в открытом исходном коде, так что решительный пользователь его обойдёт. Нужны жёсткие
+в открытом исходном коде, так что решительный п��льзователь его обойдёт. Нужны жёсткие
 лимиты — считай их на сервере.
 
 ## Структура

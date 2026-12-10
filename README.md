@@ -32,7 +32,7 @@
 ## Установка
 
 ```bash
-git clone https://github.com//zorya-ai.git
+git clone https://github.com/200234-cpu/zorya-ai.git
 cd zorya-ai
 pip install -r requirements.txt
 ```

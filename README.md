@@ -8,6 +8,8 @@
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Engine](https://img.shields.io/badge/engine-Qwen%20%2B%20Ollama-ff69b4)
+![Developer](https://img.shields.io/badge/developer-wiench-cloud)
+
 ---
 
 ## Что это
